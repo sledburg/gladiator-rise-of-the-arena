@@ -1,1 +1,2 @@
-Gladiator v3. Open index.html in a browser or upload to GitHub Pages. Choose a gladiator and weapon, then Enter arena. WASD/arrows, Space attack, Shift block, E dodge; touch buttons supported. Six heroes, eight weapons, endless animal waves.
+# Gladiator v4 — Beast Arena
+Upload index.html to GitHub Pages. Use the touch joystick or WASD/arrows to move. Space attacks, Shift blocks, E dodges. Each wave contains one species only. Every fifth wave adds a boss of that species.
