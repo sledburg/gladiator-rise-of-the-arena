@@ -1,2 +1,1 @@
-# Gladiator: Rise of the Arena v2
-Open index.html in a browser or upload it to GitHub Pages. WASD/arrows move, Space attacks, Shift blocks, E dodges. Touch controls included. Animals scale in size, health and damage. Every fifth level has a boss. The top-right counter tracks completed levels.
+Gladiator v3. Open index.html in a browser or upload to GitHub Pages. Choose a gladiator and weapon, then Enter arena. WASD/arrows, Space attack, Shift block, E dodge; touch buttons supported. Six heroes, eight weapons, endless animal waves.
