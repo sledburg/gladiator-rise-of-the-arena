@@ -1,2 +1,4 @@
-# Gladiator v4 — Beast Arena
-Upload index.html to GitHub Pages. Use the touch joystick or WASD/arrows to move. Space attacks, Shift blocks, E dodges. Each wave contains one species only. Every fifth wave adds a boss of that species.
+Gladiator v5 — Unknown Beasts
+Open index.html or upload both files to GitHub Pages.
+Joystick / WASD / arrows; Space attack, Shift shield, E dodge.
+Levels 25+ introduce fictional beasts every five levels; one species per wave.
